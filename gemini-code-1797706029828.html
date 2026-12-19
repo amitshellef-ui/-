@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mystery Island 3D</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- ייבוא Three.js בגרסת ES Modules -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <div id="crosshair">+</div>
+    <div id="status-bar">
+      <span id="location-label">אזור: חוף הדרום</span>
+      <span id="alert-label" class="safe">סטטוס: לא זוהית</span>
+    </div>
+    <div id="controls-hint">
+      WASD - תנועה | Shift - ריצה | עכבר - מבט | ESC - שחרור עכבר
+    </div>
+  </div>
+
+  <div id="overlay">
+    <div class="card">
+      <h1>האי המסתורי</h1>
+      <p>חקור את החוף, הבתים, הבונקר עם המעבדה והמגדלור — והיזהר מסיורי השומרים שמנסים לפנות אותך מהאי.</p>
+      <button id="start-btn">התחל לחקור</button>
+    </div>
+  </div>
+
+  <div id="caught-overlay" class="hidden">
+    <div class="card">
+      <h2>נתפסת על ידי הסיור!</h2>
+      <p>השומרים תפסו אותך והחזירו אותך לנקודת ההתחלה בחוף.</p>
+      <button id="restart-btn">נסה שוב</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
