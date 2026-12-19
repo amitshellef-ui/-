@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mystery Island 3D</title>
+  <title>האי המסתורי - 3D</title>
   <link rel="stylesheet" href="style.css" />
-  <!-- ייבוא Three.js בגרסת ES Modules -->
   <script type="importmap">
     {
       "imports": {
@@ -19,27 +18,20 @@
   <div id="hud">
     <div id="crosshair">+</div>
     <div id="status-bar">
-      <span id="location-label">אזור: חוף הדרום</span>
-      <span id="alert-label" class="safe">סטטוס: לא זוהית</span>
+      <span id="location-label">אזור: מזח החוף הדרומי</span>
+      <span id="coords-label">מצב: חקירה חופשית</span>
+      <span id="flashlight-label">פנס (F): כבוי</span>
     </div>
     <div id="controls-hint">
-      WASD - תנועה | Shift - ריצה | עכבר - מבט | ESC - שחרור עכבר
+      WASD - תנועה | Shift - ריצה | F - פנס | עכבר - מבט | ESC - שחרור עכבר
     </div>
   </div>
 
   <div id="overlay">
     <div class="card">
       <h1>האי המסתורי</h1>
-      <p>חקור את החוף, הבתים, הבונקר עם המעבדה והמגדלור — והיזהר מסיורי השומרים שמנסים לפנות אותך מהאי.</p>
+      <p>מפה פתוחה וגדולה לחקירה בגוף ראשון — עקוב אחרי שבילי העפר בין המזח, הכפר, המגדלור ובונקר המעבדה.</p>
       <button id="start-btn">התחל לחקור</button>
-    </div>
-  </div>
-
-  <div id="caught-overlay" class="hidden">
-    <div class="card">
-      <h2>נתפסת על ידי הסיור!</h2>
-      <p>השומרים תפסו אותך והחזירו אותך לנקודת ההתחלה בחוף.</p>
-      <button id="restart-btn">נסה שוב</button>
     </div>
   </div>
 
